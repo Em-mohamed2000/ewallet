@@ -1,0 +1,95 @@
+.container {
+  margin: auto;
+}
+.balance-screen .balance-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.balance-screen .balance-title img {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  opacity: 0.7;
+}
+.balance-screen .content {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  flex-direction: column;
+  background: url(./images/Group\ 48095464@2x.png);
+  background-size: cover;
+  
+  background-repeat: no-repeat;
+}
+.content h2{
+      font-size: 22px;
+    color: whitesmoke;
+}
+.balance-screen .content h1 {
+  font-size: 20px;
+  text-transform: capitalize;
+  color: whitesmoke;
+}
+.balance-screen .content img {
+  width: 100%;
+  height: auto;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.balance-value {
+  padding: 20px;
+  margin-top: 1rem;
+  background: radial-gradient(circle, #4cdc53 0%, rgb(31 78 135 / 92%) 100%);
+  border-radius: 8px;
+  color: black;
+  text-transform: capitalize;
+}
+.balance-value h4 {
+  font-size: 30px;
+  font-weight: 600;
+  color: whitesmoke;
+}
+.balance-value h4 span {
+  color: black;
+  font-size: 20px;
+}
+.buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.buttons button {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-direction: row;
+  width: 200px;
+  border-radius: 10px;
+  text-align: center;
+}
+.list {
+  padding: 20px;
+  text-transform: capitalize;
+}
+.list h2 {
+  font-size: 23px;
+  color: whitesmoke;
+  opacity: 0.8;
+  padding-left: 10px;
+}
+.list span {
+  font-size: 10px;
+}
+.list .fw-bold {
+  color: #115f14;
+}
+
+table th {
+  font-weight: 600;
+  color: #54b4d3;
+  font-family: sans-serif;
+}
